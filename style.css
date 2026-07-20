@@ -1,0 +1,13 @@
+* {
+          padding: 0;
+          margin: 0;
+}
+
+H1 {
+          width:70vw;
+          margin: 10vw auto;
+          margin-top: 2vh;
+          color:chartreuse;
+          background-color: cornsilk;
+          font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
